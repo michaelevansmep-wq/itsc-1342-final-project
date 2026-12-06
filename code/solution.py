@@ -26,7 +26,7 @@ class IncidentInvestigator:
 
     def stage1_find_user(self):
         # 70% Milestone
-        raw_data = self.fetch_file("network_capture.json")
+        raw_data = self.fetch_file("network_capture..json")
         packets = json.loads(raw_data)
 
         for packet in packets:
