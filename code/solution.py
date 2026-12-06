@@ -1,4 +1,3 @@
-
 # Michael Evans - Final Project (Incident Response CTF)
 import urllib.request
 import json
